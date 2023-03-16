@@ -1,5 +1,3 @@
-# ADR 0
-
 Date: 2023-03-16
 
 Driver: Martin Weise
