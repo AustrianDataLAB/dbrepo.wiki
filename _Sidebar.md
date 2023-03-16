@@ -1,8 +1,8 @@
 ### Home
 
-* [Home](/home)
+* [Home](https://github.com/AustrianDataLAB/dbrepo/wiki)
 
 ### ADRs
 
-* [ADR-0](/adrs/ADR-0)
-* [ADR-1](/adrs/ADR-1)
+* [ADR-0](https://github.com/AustrianDataLAB/dbrepo/wiki/ADR-0)
+* [ADR-1](https://github.com/AustrianDataLAB/dbrepo/wiki/ADR-1)
