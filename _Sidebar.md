@@ -11,4 +11,4 @@
 * [ADR-4](https://github.com/AustrianDataLAB/dbrepo/wiki/ADR-4)
 
 ### Presentation
-* [structure](https://github.com/AustrianDataLAB/dbrepo/wiki/structure)
+* [Structure](https://github.com/AustrianDataLAB/dbrepo/wiki/structure)
