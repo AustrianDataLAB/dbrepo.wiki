@@ -14,10 +14,10 @@
 - [ ] everyone's commits are signed on the relevant branches
 - [x] a license
 - [x] at least three decision records (e.g. ADRs)
-- [ ] a versioning scheme (how do you increment versions)
+- [x] a versioning scheme (how do you increment versions)
 - [x] a CD pipeline that can be triggered manually
 - [x] a package (e.g. a Helm Chart)
-- [ ] a Readme that explains how to use it
+- [x] a Readme that explains how to use it
 
 
 ## Needed actions:
