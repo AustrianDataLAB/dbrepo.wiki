@@ -25,4 +25,8 @@
 
 ## Presentation structure
 
-- 
+- Pitch why and what is dbrepo: Martin
+- Features: Screenshots application and what it is used for: Josef
+- Deployment and CICD: Lukas
+- Roadmap: Tobias
+
