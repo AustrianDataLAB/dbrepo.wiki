@@ -12,3 +12,4 @@
 
 ### Presentation
 * [Structure](https://github.com/AustrianDataLAB/dbrepo/wiki/structure)
+* [Agenda Discussion](https://github.com/AustrianDataLAB/dbrepo/wiki/)
