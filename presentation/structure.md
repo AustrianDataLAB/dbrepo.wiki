@@ -30,3 +30,11 @@
 - Deployment and CICD: Lukas
 - Roadmap: Tobias
 
+
+## Part Lukas
+ 
+* CI/CD
+* Deployment
+* Security / Vulnerabilities
+* Build Process
+
