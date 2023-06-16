@@ -80,5 +80,5 @@
 
 # Original Notes from the Meeting
 
-![Agenda1!](../media/AGENDA_1.jpg "Agenda 1")
-![Agenda2!](../media/AGENDA_2.jpg "Agenda 2")
+![Agenda1!](media/AGENDA_1.jpg "Agenda 1")
+![Agenda2!](media/AGENDA_2.jpg "Agenda 2")
